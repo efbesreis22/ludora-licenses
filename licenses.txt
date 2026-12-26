@@ -1,100 +1,104 @@
-﻿JN8H-6NRZ-RTVC-DYKT
-N8UU-8MMA-PUKX-7QAF
-2B4X-24QJ-6A44-A8Z6
-SAUL-YCRF-SN4H-NWSA
-YGCG-UCVW-KJYL-ZM4Q
-D78N-QRWE-7ALG-AQK4
-ME5E-PPMC-V92N-CSCN
-CUWS-7KEU-5BLN-JGT7
-B2RH-SX8S-ZL24-M9SE
-5AVA-MXH2-G683-ZMX3
-7BYL-RPQQ-RT7R-VHJ5
-DL9C-CAX6-9D9L-H99E
-EPPN-X8FG-RP3E-86HJ
-FRD3-F4W8-LQGH-ATKB
-6QPY-BQGR-8NHU-KEEP
-EGH9-LMEG-B2J5-2F99
-6MMD-G5SB-5CF4-VCQS
-5MFX-87HZ-75UK-2JBQ
-KVDS-YA3D-7GZN-PPFA
-5YHQ-8YUC-223B-KNAM
-XAX3-2QDZ-XN9U-SG75
-ZW2F-GKH9-VVRM-FWY2
-NMXL-GMR7-UX7L-D5X5
-7LL6-FT7C-QKM7-D6VC
-C2EU-TY4A-3M4T-7NQK
-9QSU-EHP2-YKRE-YF3B
-RVVU-XR9S-Y2XB-7ZLA
-4PU5-GYYY-M866-RT7U
-RXCA-9BE9-CMSH-VMJU
-S63F-SL68-RCWY-3N8Y
-7RTD-N9ME-8N5Z-XAF3
-KCLF-6UFM-F47Z-MW3E
-MTK2-R434-E6K5-B8AD
-YMLZ-ZL7T-8WHC-T5E4
-WUH6-3DN7-BK8Z-X7DU
-QLTY-WNXM-ZGKX-X8KY
-6V7H-YU27-6C3P-XYCX
-8T5T-WFNQ-YFVC-PA5U
-PG72-QZHR-GF9Y-S4QE
-YRVD-Z7EY-ZK46-3UJL
-ED5Y-PXC2-S3BD-LZW3
-UHRQ-HZ25-RF7G-FM6Q
-YYBG-GJW5-WLV6-PXAG
-GMGQ-YZWX-UUZS-DJNS
-L54J-XMNW-475G-XL6E
-NBYL-RXCB-APF3-UPZ9
-F3FX-C6VC-UX3J-7LTU
-TV8Z-6Y67-2SFW-P2KL
-YA3S-VUV5-J6WA-7E8B
-M3YX-QP9L-EWZ9-RYN2
-Y7JF-TH6E-9MDV-9X6P
-957T-D3DX-JAPC-QA5H
-M2NL-KDGB-7FH5-X6WN
-UPE2-L33F-PJ2R-RNHW
-B8ZF-ZKCQ-9VYC-5NHG
-ZCGF-NT5B-KBQW-K4AC
-A6XQ-KVB4-7BBE-N3DQ
-K8WK-NFR6-QYF2-4JNX
-D5Q2-JNRT-R83F-ETUR
-5578-PZEF-C6GY-C7RT
-LSEJ-WEXC-7R5V-Y65C
-SF8M-PNQG-VCT3-3A69
-LY94-BXVQ-VFFT-CE7K
-G8V8-CR9T-CNC7-ZQJ2
-KTH6-MSYJ-QNWG-BESL
-T6YB-5XKM-KZNX-WMBS
-59UV-FKRS-CW9D-TCCV
-DA2Z-AG6H-WZVW-2P8K
-SK3E-XJVT-YJWP-GJBW
-NN2H-33K7-TFLY-4KU5
-DK7V-NE48-UZXG-T7A6
-AHH9-AHCK-LPBA-7Z3R
-DWPF-68SC-NZY4-QRMH
-6DXB-T4V7-BXLH-PLCE
-64KY-MPCY-6NFL-3PXY
-MFMD-HQTP-RYRL-3NVA
-E733-9PF3-XJG2-4TY8
-BZFE-SPWD-N5ZJ-MMWV
-UTBP-WXCG-G28P-T43T
-XC75-DFJ7-MJNG-PMGY
-WVHU-SPJJ-7MDH-8LXW
-NEYY-G7RT-9L65-5E27
-TU2A-Q4TQ-NFYZ-WTBA
-F3FF-QRQD-HRBT-LZYK
-4L49-V4A4-5F6Y-R8BU
-YX94-B2KD-R96T-3UNT
-6MPC-WQ2T-WB8P-WZFX
-F3L8-DGJM-PL4F-XV52
-DZJN-B8RB-FVMM-KBQ6
-B6TJ-56DC-URQW-29SC
-GWLM-73NA-WBPS-TLC4
-5NBQ-ZDZ9-LJ8U-4S9Z
-DHH5-YUMF-J9S2-F5PH
-MU76-KYZ2-DSGK-VKEY
-WHWU-EYJJ-DEFR-NQE8
-3CP5-6ADH-UEAA-4ACV
-BYEU-EMKM-7PBD-DYUV
-7SSU-2Z5Z-W3RF-WDMN
-XFAJ-XPQL-M22D-BXTY
-XJ5K-3S9L-9VHH-DAKX
+# Ludora lisans anahtarları
+# Format: ANAHTAR | bilgisayar: <donanim kimligi ya da bos> | bitis: <ISO tarih ya da bos> | not: <opsiyonel>
+# 'bilgisayar:' alanini bosaltirsaniz o anahtar tekrar herhangi bir bilgisayara baglanabilir.
+
+JN8H-6NRZ-RTVC-DYKT | bilgisayar:  | bitis:  | not: 
+N8UU-8MMA-PUKX-7QAF | bilgisayar:  | bitis:  | not: 
+2B4X-24QJ-6A44-A8Z6 | bilgisayar: db9ee28fc858f3e6231a309b0d9adc885342c4ffdfcca5e3195e4e5921153425 | bitis: 2027-01-25T16:18:43.327Z | not: 
+SAUL-YCRF-SN4H-NWSA | bilgisayar:  | bitis:  | not: 
+YGCG-UCVW-KJYL-ZM4Q | bilgisayar:  | bitis:  | not: 
+D78N-QRWE-7ALG-AQK4 | bilgisayar:  | bitis:  | not: 
+ME5E-PPMC-V92N-CSCN | bilgisayar:  | bitis:  | not: 
+CUWS-7KEU-5BLN-JGT7 | bilgisayar:  | bitis:  | not: 
+B2RH-SX8S-ZL24-M9SE | bilgisayar:  | bitis:  | not: 
+5AVA-MXH2-G683-ZMX3 | bilgisayar:  | bitis:  | not: 
+7BYL-RPQQ-RT7R-VHJ5 | bilgisayar:  | bitis:  | not: 
+DL9C-CAX6-9D9L-H99E | bilgisayar:  | bitis:  | not: 
+EPPN-X8FG-RP3E-86HJ | bilgisayar:  | bitis:  | not: 
+FRD3-F4W8-LQGH-ATKB | bilgisayar:  | bitis:  | not: 
+6QPY-BQGR-8NHU-KEEP | bilgisayar:  | bitis:  | not: 
+EGH9-LMEG-B2J5-2F99 | bilgisayar:  | bitis:  | not: 
+6MMD-G5SB-5CF4-VCQS | bilgisayar:  | bitis:  | not: 
+5MFX-87HZ-75UK-2JBQ | bilgisayar:  | bitis:  | not: 
+KVDS-YA3D-7GZN-PPFA | bilgisayar:  | bitis:  | not: 
+5YHQ-8YUC-223B-KNAM | bilgisayar:  | bitis:  | not: 
+XAX3-2QDZ-XN9U-SG75 | bilgisayar:  | bitis:  | not: 
+ZW2F-GKH9-VVRM-FWY2 | bilgisayar:  | bitis:  | not: 
+NMXL-GMR7-UX7L-D5X5 | bilgisayar:  | bitis:  | not: 
+7LL6-FT7C-QKM7-D6VC | bilgisayar:  | bitis:  | not: 
+C2EU-TY4A-3M4T-7NQK | bilgisayar:  | bitis:  | not: 
+9QSU-EHP2-YKRE-YF3B | bilgisayar:  | bitis:  | not: 
+RVVU-XR9S-Y2XB-7ZLA | bilgisayar:  | bitis:  | not: 
+4PU5-GYYY-M866-RT7U | bilgisayar:  | bitis:  | not: 
+RXCA-9BE9-CMSH-VMJU | bilgisayar:  | bitis:  | not: 
+S63F-SL68-RCWY-3N8Y | bilgisayar:  | bitis:  | not: 
+7RTD-N9ME-8N5Z-XAF3 | bilgisayar:  | bitis:  | not: 
+KCLF-6UFM-F47Z-MW3E | bilgisayar:  | bitis:  | not: 
+MTK2-R434-E6K5-B8AD | bilgisayar:  | bitis:  | not: 
+YMLZ-ZL7T-8WHC-T5E4 | bilgisayar:  | bitis:  | not: 
+WUH6-3DN7-BK8Z-X7DU | bilgisayar:  | bitis:  | not: 
+QLTY-WNXM-ZGKX-X8KY | bilgisayar:  | bitis:  | not: 
+6V7H-YU27-6C3P-XYCX | bilgisayar:  | bitis:  | not: 
+8T5T-WFNQ-YFVC-PA5U | bilgisayar:  | bitis:  | not: 
+PG72-QZHR-GF9Y-S4QE | bilgisayar:  | bitis:  | not: 
+YRVD-Z7EY-ZK46-3UJL | bilgisayar:  | bitis:  | not: 
+ED5Y-PXC2-S3BD-LZW3 | bilgisayar:  | bitis:  | not: 
+UHRQ-HZ25-RF7G-FM6Q | bilgisayar:  | bitis:  | not: 
+YYBG-GJW5-WLV6-PXAG | bilgisayar:  | bitis:  | not: 
+GMGQ-YZWX-UUZS-DJNS | bilgisayar:  | bitis:  | not: 
+L54J-XMNW-475G-XL6E | bilgisayar:  | bitis:  | not: 
+NBYL-RXCB-APF3-UPZ9 | bilgisayar:  | bitis:  | not: 
+F3FX-C6VC-UX3J-7LTU | bilgisayar:  | bitis:  | not: 
+TV8Z-6Y67-2SFW-P2KL | bilgisayar:  | bitis:  | not: 
+YA3S-VUV5-J6WA-7E8B | bilgisayar:  | bitis:  | not: 
+M3YX-QP9L-EWZ9-RYN2 | bilgisayar:  | bitis:  | not: 
+Y7JF-TH6E-9MDV-9X6P | bilgisayar:  | bitis:  | not: 
+957T-D3DX-JAPC-QA5H | bilgisayar:  | bitis:  | not: 
+M2NL-KDGB-7FH5-X6WN | bilgisayar:  | bitis:  | not: 
+UPE2-L33F-PJ2R-RNHW | bilgisayar:  | bitis:  | not: 
+B8ZF-ZKCQ-9VYC-5NHG | bilgisayar:  | bitis:  | not: 
+ZCGF-NT5B-KBQW-K4AC | bilgisayar:  | bitis:  | not: 
+A6XQ-KVB4-7BBE-N3DQ | bilgisayar:  | bitis:  | not: 
+K8WK-NFR6-QYF2-4JNX | bilgisayar:  | bitis:  | not: 
+D5Q2-JNRT-R83F-ETUR | bilgisayar:  | bitis:  | not: 
+5578-PZEF-C6GY-C7RT | bilgisayar:  | bitis:  | not: 
+LSEJ-WEXC-7R5V-Y65C | bilgisayar:  | bitis:  | not: 
+SF8M-PNQG-VCT3-3A69 | bilgisayar:  | bitis:  | not: 
+LY94-BXVQ-VFFT-CE7K | bilgisayar:  | bitis:  | not: 
+G8V8-CR9T-CNC7-ZQJ2 | bilgisayar:  | bitis:  | not: 
+KTH6-MSYJ-QNWG-BESL | bilgisayar:  | bitis:  | not: 
+T6YB-5XKM-KZNX-WMBS | bilgisayar:  | bitis:  | not: 
+59UV-FKRS-CW9D-TCCV | bilgisayar:  | bitis:  | not: 
+DA2Z-AG6H-WZVW-2P8K | bilgisayar:  | bitis:  | not: 
+SK3E-XJVT-YJWP-GJBW | bilgisayar:  | bitis:  | not: 
+NN2H-33K7-TFLY-4KU5 | bilgisayar:  | bitis:  | not: 
+DK7V-NE48-UZXG-T7A6 | bilgisayar:  | bitis:  | not: 
+AHH9-AHCK-LPBA-7Z3R | bilgisayar:  | bitis:  | not: 
+DWPF-68SC-NZY4-QRMH | bilgisayar:  | bitis:  | not: 
+6DXB-T4V7-BXLH-PLCE | bilgisayar:  | bitis:  | not: 
+64KY-MPCY-6NFL-3PXY | bilgisayar:  | bitis:  | not: 
+MFMD-HQTP-RYRL-3NVA | bilgisayar:  | bitis:  | not: 
+E733-9PF3-XJG2-4TY8 | bilgisayar:  | bitis:  | not: 
+BZFE-SPWD-N5ZJ-MMWV | bilgisayar:  | bitis:  | not: 
+UTBP-WXCG-G28P-T43T | bilgisayar:  | bitis:  | not: 
+XC75-DFJ7-MJNG-PMGY | bilgisayar:  | bitis:  | not: 
+WVHU-SPJJ-7MDH-8LXW | bilgisayar:  | bitis:  | not: 
+NEYY-G7RT-9L65-5E27 | bilgisayar:  | bitis:  | not: 
+TU2A-Q4TQ-NFYZ-WTBA | bilgisayar:  | bitis:  | not: 
+F3FF-QRQD-HRBT-LZYK | bilgisayar:  | bitis:  | not: 
+4L49-V4A4-5F6Y-R8BU | bilgisayar:  | bitis:  | not: 
+YX94-B2KD-R96T-3UNT | bilgisayar:  | bitis:  | not: 
+6MPC-WQ2T-WB8P-WZFX | bilgisayar:  | bitis:  | not: 
+F3L8-DGJM-PL4F-XV52 | bilgisayar:  | bitis:  | not: 
+DZJN-B8RB-FVMM-KBQ6 | bilgisayar:  | bitis:  | not: 
+B6TJ-56DC-URQW-29SC | bilgisayar:  | bitis:  | not: 
+GWLM-73NA-WBPS-TLC4 | bilgisayar:  | bitis:  | not: 
+5NBQ-ZDZ9-LJ8U-4S9Z | bilgisayar:  | bitis:  | not: 
+DHH5-YUMF-J9S2-F5PH | bilgisayar:  | bitis:  | not: 
+MU76-KYZ2-DSGK-VKEY | bilgisayar:  | bitis:  | not: 
+WHWU-EYJJ-DEFR-NQE8 | bilgisayar:  | bitis:  | not: 
+3CP5-6ADH-UEAA-4ACV | bilgisayar:  | bitis:  | not: 
+BYEU-EMKM-7PBD-DYUV | bilgisayar:  | bitis:  | not: 
+7SSU-2Z5Z-W3RF-WDMN | bilgisayar:  | bitis:  | not: 
+XFAJ-XPQL-M22D-BXTY | bilgisayar:  | bitis:  | not: 
+XJ5K-3S9L-9VHH-DAKX | bilgisayar:  | bitis:  | not: 
