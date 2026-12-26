@@ -97,7 +97,7 @@ GWLM-73NA-WBPS-TLC4 | bilgisayar:  | bitis:  | not:
 DHH5-YUMF-J9S2-F5PH | bilgisayar:  | bitis:  | not: 
 MU76-KYZ2-DSGK-VKEY | bilgisayar:  | bitis:  | not: 
 WHWU-EYJJ-DEFR-NQE8 | bilgisayar:  | bitis:  | not: 
-3CP5-6ADH-UEAA-4ACV | bilgisayar:  | bitis:  | not: 
+3CP5-6ADH-UEAA-4ACV | bilgisayar: 704113237811ec1e65331c2d1ba8e5d0495a2b82b243510e77635bca9ec98066 | bitis: 2027-01-25T17:01:12.041Z | not: 
 BYEU-EMKM-7PBD-DYUV | bilgisayar:  | bitis:  | not: 
 7SSU-2Z5Z-W3RF-WDMN | bilgisayar:  | bitis:  | not: 
 XFAJ-XPQL-M22D-BXTY | bilgisayar:  | bitis:  | not: 
